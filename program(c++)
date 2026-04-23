@@ -14,3 +14,33 @@ int main() {
     
     return 0;
 }
+
+#include <iostream>
+
+// Function declarations
+int add(int a, int b) {
+    return a + b;
+}
+
+int subtract(int a, int b) {
+    return a - b;
+}
+
+int main() {
+    int x, y;
+    
+    std::cout << "Enter first number: ";
+    std::cin >> x;
+    
+    std::cout << "Enter second number: ";
+    std::cin >> y;
+    
+    int sum = add(x, y);
+    int difference = subtract(x, y);
+    
+    std::cout << "\n--- Results ---" << std::endl;
+    std::cout << x << " + " << y << " = " << sum << std::endl;
+    std::cout << x << " - " << y << " = " << difference << std::endl;
+    
+    return 0;
+}
